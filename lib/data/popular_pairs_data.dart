@@ -1,0 +1,68 @@
+// Top popular route pairs in Vadodara
+class PopularRoutePair {
+  final String fromDestinationId;
+  final String toDestinationId;
+  final String label;
+
+  const PopularRoutePair({
+    required this.fromDestinationId,
+    required this.toDestinationId,
+    required this.label,
+  });
+}
+
+final List<PopularRoutePair> popularRoutePairs = [
+  PopularRoutePair(fromDestinationId: 'manjalpur', toDestinationId: 'railway_station', label: 'Manjalpur ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'akota', toDestinationId: 'sayajigunj', label: 'Akota ↔ Sayajigunj'),
+  PopularRoutePair(fromDestinationId: 'gotri', toDestinationId: 'alkapuri', label: 'Gotri ↔ Alkapuri'),
+  PopularRoutePair(fromDestinationId: 'waghodia_road', toDestinationId: 'railway_station', label: 'Waghodia Road ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'manjalpur', toDestinationId: 'alkapuri', label: 'Manjalpur ↔ Alkapuri'),
+  PopularRoutePair(fromDestinationId: 'akota', toDestinationId: 'railway_station', label: 'Akota ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'gotri', toDestinationId: 'railway_station', label: 'Gotri ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'parul_university', toDestinationId: 'railway_station', label: 'Parul University ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'airport', toDestinationId: 'railway_station', label: 'Airport ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'fatehgunj', toDestinationId: 'railway_station', label: 'Fatehgunj ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'karelibaug', toDestinationId: 'railway_station', label: 'Karelibaug ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'makarpura', toDestinationId: 'railway_station', label: 'Makarpura ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'subhanpura', toDestinationId: 'alkapuri', label: 'Subhanpura ↔ Alkapuri'),
+  PopularRoutePair(fromDestinationId: 'sama', toDestinationId: 'railway_station', label: 'Sama ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'tarsali', toDestinationId: 'railway_station', label: 'Tarsali ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'chhani', toDestinationId: 'railway_station', label: 'Chhani ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'ms_university', toDestinationId: 'manjalpur', label: 'MS University ↔ Manjalpur'),
+  PopularRoutePair(fromDestinationId: 'ms_university', toDestinationId: 'gotri', label: 'MS University ↔ Gotri'),
+  PopularRoutePair(fromDestinationId: 'bhayli', toDestinationId: 'railway_station', label: 'Bhayli ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'vasna', toDestinationId: 'alkapuri', label: 'Vasna ↔ Alkapuri'),
+  PopularRoutePair(fromDestinationId: 'tandalja', toDestinationId: 'railway_station', label: 'Tandalja ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'atladara', toDestinationId: 'railway_station', label: 'Atladara ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'dandia_bazaar', toDestinationId: 'alkapuri', label: 'Dandia Bazaar ↔ Alkapuri'),
+  PopularRoutePair(fromDestinationId: 'mandvi', toDestinationId: 'railway_station', label: 'Mandvi ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'nyay_mandir', toDestinationId: 'alkapuri', label: 'Nyay Mandir ↔ Alkapuri'),
+  PopularRoutePair(fromDestinationId: 'panigate', toDestinationId: 'railway_station', label: 'Panigate ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'ajwa_road', toDestinationId: 'railway_station', label: 'Ajwa Road ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'gorwa', toDestinationId: 'railway_station', label: 'Gorwa ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'inorbit_mall', toDestinationId: 'railway_station', label: 'Inorbit Mall ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'race_course', toDestinationId: 'sayajigunj', label: 'Race Course ↔ Sayajigunj'),
+  PopularRoutePair(fromDestinationId: 'sevasi', toDestinationId: 'alkapuri', label: 'Sevasi ↔ Alkapuri'),
+  PopularRoutePair(fromDestinationId: 'kalali', toDestinationId: 'sayajigunj', label: 'Kalali ↔ Sayajigunj'),
+  PopularRoutePair(fromDestinationId: 'vadsar', toDestinationId: 'railway_station', label: 'Vadsar ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'danteshwar', toDestinationId: 'sayajigunj', label: 'Danteshwar ↔ Sayajigunj'),
+  PopularRoutePair(fromDestinationId: 'pratapnagar', toDestinationId: 'alkapuri', label: 'Pratapnagar ↔ Alkapuri'),
+  PopularRoutePair(fromDestinationId: 'new_vip_road', toDestinationId: 'railway_station', label: 'New VIP Road ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'harni', toDestinationId: 'sayajigunj', label: 'Harni ↔ Sayajigunj'),
+  PopularRoutePair(fromDestinationId: 'nizampura', toDestinationId: 'sayajigunj', label: 'Nizampura ↔ Sayajigunj'),
+  PopularRoutePair(fromDestinationId: 'navayard', toDestinationId: 'sayajigunj', label: 'Navayard ↔ Sayajigunj'),
+  PopularRoutePair(fromDestinationId: 'ssg_hospital', toDestinationId: 'gotri', label: 'SSG Hospital ↔ Gotri'),
+  PopularRoutePair(fromDestinationId: 'kala_ghoda', toDestinationId: 'manjalpur', label: 'Kala Ghoda ↔ Manjalpur'),
+  PopularRoutePair(fromDestinationId: 'padra_road', toDestinationId: 'railway_station', label: 'Padra Road ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'vadodara_gidc', toDestinationId: 'railway_station', label: 'Makarpura GIDC ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'manjusar', toDestinationId: 'railway_station', label: 'Manjusar GIDC ↔ Railway Station'),
+  PopularRoutePair(fromDestinationId: 'waghodia', toDestinationId: 'sayajigunj', label: 'Waghodia ↔ Sayajigunj'),
+  PopularRoutePair(fromDestinationId: 'gotri', toDestinationId: 'sama', label: 'Gotri ↔ Sama'),
+  PopularRoutePair(fromDestinationId: 'manjalpur', toDestinationId: 'gotri', label: 'Manjalpur ↔ Gotri'),
+  PopularRoutePair(fromDestinationId: 'akota', toDestinationId: 'karelibaug', label: 'Akota ↔ Karelibaug'),
+  PopularRoutePair(fromDestinationId: 'tarsali', toDestinationId: 'gotri', label: 'Tarsali ↔ Gotri'),
+  PopularRoutePair(fromDestinationId: 'fatehpura', toDestinationId: 'sayajigunj', label: 'Fatehpura ↔ Sayajigunj'),
+  PopularRoutePair(fromDestinationId: 'lalbaug', toDestinationId: 'alkapuri', label: 'Lalbaug ↔ Alkapuri'),
+  PopularRoutePair(fromDestinationId: 'makarpura', toDestinationId: 'chhani', label: 'Makarpura ↔ Chhani'),
+  PopularRoutePair(fromDestinationId: 'sama', toDestinationId: 'makarpura', label: 'Sama ↔ Makarpura'),
+];
